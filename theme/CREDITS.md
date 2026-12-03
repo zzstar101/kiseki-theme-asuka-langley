@@ -21,5 +21,5 @@ This pack **does not** bundle any font binaries. `tokens.json#typography` refere
 | Font ID | Upstream family | Upstream license |
 | :--- | :--- | :--- |
 | `jetbrains-mono-nf` | JetBrainsMono Nerd Font (primary monospace code & Nerd Font icons) | SIL Open Font License 1.1 |
-| `eva-mincho-90` | [EVA Mincho 90](https://github.com/zzstar101/eva-mincho-90) (90%-condensed Pan-CJK Mincho derived from Noto Serif CJK SC Black) | SIL Open Font License 1.1 |
+| `EVA Mincho 90` (`eva-mincho-90`) | [EVA Mincho 90](https://github.com/zzstar101/eva-mincho-90) (90%-condensed Pan-CJK Mincho derived from Noto Serif CJK SC Black; matched to catalog ID `eva-mincho-90` for auto-install while keeping the concrete OS family name for all CLI versions) | SIL Open Font License 1.1 |
 | `maple-mono-nf-cn` | Maple Mono NF CN (offline CJK fallback) | SIL Open Font License 1.1 |
