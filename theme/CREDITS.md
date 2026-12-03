@@ -16,10 +16,10 @@ Inspired by **Asuka Langley** (式波・アスカ・ラングレー / 惣流・�
 
 ## Fonts
 
-This pack **does not** bundle any font binaries. `tokens.json#typography` references built-in Font Catalog IDs with an optional Mincho CJK display fallback:
+This pack **does not** bundle any font binaries. `tokens.json#typography` references Kiseki Font Catalog IDs only (auto-installed on Windows, macOS, and Linux via `kiseki theme install`):
 
-| Font ID / Family | Role | Upstream license |
+| Font ID | Upstream family | Upstream license |
 | :--- | :--- | :--- |
-| `jetbrains-mono-nf` | Primary monospace code & Nerd Font icons (auto-installed by Kiseki) | SIL Open Font License 1.1 |
-| `EVA Mincho 90` / `Noto Serif CJK SC` | Optional 90%-condensed Black Mincho CJK display fallback for authentic EVA title-card kanji/kana | SIL Open Font License 1.1 |
-| `maple-mono-nf-cn` | Automatic CJK fallback when Mincho is not installed (auto-installed by Kiseki) | SIL Open Font License 1.1 |
+| `jetbrains-mono-nf` | JetBrainsMono Nerd Font (primary monospace code & Nerd Font icons) | SIL Open Font License 1.1 |
+| `eva-mincho-90` | [EVA Mincho 90](https://github.com/zzstar101/eva-mincho-90) (90%-condensed Pan-CJK Mincho derived from Noto Serif CJK SC Black) | SIL Open Font License 1.1 |
+| `maple-mono-nf-cn` | Maple Mono NF CN (offline CJK fallback) | SIL Open Font License 1.1 |
